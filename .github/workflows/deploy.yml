@@ -1,9 +1,8 @@
 name: CD - Deploy Automático
 
 # Quando executar este workflow
+# O projeto foi encerrado: só roda quando alguém aciona à mão, para um push não religar o sistema
 on:
-  push:
-    branches: [main]
   workflow_dispatch: # Permite execução manual
 
 # Jobs que serão executados

@@ -4,14 +4,16 @@
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![Docker](https://img.shields.io/badge/Docker-Ready-blue)
 ![SMS](https://img.shields.io/badge/SMS-SMSDev-orange)
-![Status](https://img.shields.io/badge/Status-Produção-brightgreen)
+![Status](https://img.shields.io/badge/Status-Encerrado-lightgrey)
 ![Deploy](https://img.shields.io/badge/Deploy-Railway-purple)
 ![Tests](https://img.shields.io/badge/Tests-250%20testes-success)
 ![Coverage](https://img.shields.io/badge/Coverage-81%25-brightgreen)
 
 > Sistema completo de gestão para barbearias desenvolvido em Django, com funcionalidades avançadas de agendamento, gestão de clientes, relatórios financeiros e notificações por SMS.
 
-**🌐 [Ver em Produção](https://kevembarber.up.railway.app/)** | **📧 Contato:** doug.dev@hotmail.com
+**Projeto encerrado.** O sistema foi publicado em 2025 e hoje está fora do ar. O código e as telas continuam aqui para consulta.
+
+**📧 Contato:** doug.dev@hotmail.com
 
 ---
 
@@ -172,24 +174,20 @@ Criar uma solução completa que modernize o atendimento de barbearias, automati
 - ✅ **250 testes automatizados**
 - ✅ **81% de cobertura de código**
 - ✅ **9 categorias de testes** (unitários, integração, segurança, performance, etc.)
-- ✅ **Sistema em produção** e funcionando
+- ✅ **Publicado em produção** em 2025, no Railway
 - ✅ **100% responsivo** (mobile-first)
 - ✅ **Integração com API externa** (SMSDev)
 
 ---
 
-## 🌟 Sistema em Produção
+## 🌟 Como Foi Publicado
 
-O sistema está **hospedado e funcionando** em produção:
-
-- **🌐 URL:** https://kevembarber.up.railway.app/
-- **✅ Status:** Ativo e monitorado 24/7
-- **🔒 SSL:** Certificado HTTPS ativo
-- **⚡ Performance:** Otimizado com cache e compressão
+O sistema foi publicado em 2025 no Railway. O projeto terminou e o endereço público foi desligado.
 
 ### Características do Deploy:
 - ✅ Deploy automático via Git
 - ✅ Banco de dados PostgreSQL
+- ✅ Certificado HTTPS
 - ✅ Arquivos estáticos otimizados
 - ✅ Variáveis de ambiente seguras
 - ✅ Logs centralizados
@@ -205,8 +203,8 @@ O sistema está **hospedado e funcionando** em produção:
 ### Passos Rápidos
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/notdougz/projeto-barbeiro.git
-cd projeto-barbeiro
+git clone https://github.com/notdougz/projeto-barbearia.git
+cd projeto-barbearia
 
 # 2. Configure as variáveis de ambiente (opcional)
 cp env_example.txt .env
@@ -221,7 +219,7 @@ Para mais detalhes técnicos, consulte a documentação do projeto.
 
 ---
 
-## 📈 Melhorias Futuras Planejadas
+## 📈 Ideias para Evoluir o Sistema
 
 - [ ] App mobile para clientes
 - [ ] Integração com WhatsApp
