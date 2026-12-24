@@ -5,6 +5,10 @@
 [build]
 builder = "dockerfile"
 
+# O projeto foi encerrado: com este caminho, que não existe, nenhum push cria um deploy novo.
+# Para voltar a publicar a cada push, apague a linha abaixo.
+watchPatterns = ["/religar-o-sistema"]
+
 # IMPORTANTE: Não definir startCommand aqui!
 # O Dockerfile já define o ENTRYPOINT que será usado
 # Se houver startCommand definido no painel do Railway, REMOVA!
